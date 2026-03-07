@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "weather_server": {
+            "url": "http://localhost:8000/mcp/",
+            "type": "streamable-http"
+        },
+         "math_server": {
+            "url": "http://localhost:8001/mcp/",
+            "type": "streamable-http"
+        }
+    }
+}
